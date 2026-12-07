@@ -1,0 +1,7 @@
+version: '1'
+project:
+  name: calendario_spazzatura2
+  repo: webcuser/calendario_spazzatura2
+  provider: github
+tasks: []
+spec_hash: a07800a69549cee0
